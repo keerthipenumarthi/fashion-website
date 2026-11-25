@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - Winter Store</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background-color: #f4f6f8;
+      color: #222;
+    }
+
+    /* Top Navigation Bar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 32px;
+      background-color: #ffffff;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #007bff;
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+      font-size: 15px;
+    }
+
+    .nav-links a:hover {
+      color: #007bff;
+    }
+
+    /* Hero Banner */
+    .hero {
+      text-align: center;
+      padding: 70px 20px;
+      background: linear-gradient(135deg, #007bff, #0056b3);
+      color: white;
+    }
+
+    .hero h1 {
+      margin: 0 0 12px;
+      font-size: 36px;
+    }
+
+    .hero p {
+      margin: 0 0 24px;
+      font-size: 18px;
+      opacity: 0.92;
+    }
+
+    .btn-shop {
+      display: inline-block;
+      padding: 14px 28px;
+      background-color: #ffffff;
+      color: #007bff;
+      font-size: 16px;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+
+    .btn-shop:hover {
+      background-color: #f0f0f0;
+    }
+
+    /* Featured Preview Section */
+    .featured-section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+      text-align: center;
+    }
+
+    .featured-section h2 {
+      margin-bottom: 24px;
+    }
+
+    .featured-grid {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .featured-card {
+      background: #ffffff;
+      width: 260px;
+      padding: 16px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+      text-align: center;
+    }
+
+    .featured-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .featured-card h3 {
+      margin: 12px 0 6px;
+      font-size: 17px;
+    }
+
+    .featured-card p {
+      margin: 0 0 12px;
+      font-weight: bold;
+      color: #007bff;
+    }
+
+    .btn-view {
+      display: inline-block;
+      padding: 8px 16px;
+      background-color: #007bff;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      color: #666;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Menu -->
+  <nav class="navbar">
+    <a href="home.html" class="logo">Winter Store</a>
+    <div class="nav-links">
+      <a href="home.html">Home</a>
+      <a href="website.html">Shop Jackets</a>
+      <a href="login.html">Login</a>
+      <a href="logout.html">Logout</a>
+    </div>
+  </nav>
+
+  <!-- Welcome Hero Banner -->
+  <section class="hero">
+    <h1>Winter Jacket Collection 2026</h1>
+    <p>Stay warm in style with quilted puffers, belted coats, and fur-trimmed parkas.</p>
+    <a href="website.html" class="btn-shop">Shop All Jackets</a>
+  </section>
+
+  <!-- Featured Products Preview -->
+  <section class="featured-section">
+    <h2>Popular Picks</h2>
+    <div class="featured-grid">
+
+      <div class="featured-card">
+        <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQ0lMCJS_8sOX1P41IKg2b8p0Woxz80Sg-qApmWKbY7dCsX_BJv-bnrXLJh9tb9xpgoSA5j0lDRBoEBB4FGkoJCFhXv2aeTxxK8u8Ai6NZf" alt="Grey Hooded Puffer Jacket">
+        <h3>Grey Hooded Puffer</h3>
+        <p>₹1,499</p>
+        <a href="website.html" class="btn-view">View Options</a>
+      </div>
+
+      <div class="featured-card">
+       <img src = "https://image.hm.com/assets/hm/f2/55/f25583f1cb02e11a831bdb4996f120401cb34d4a.jpg?imwidth=2160" alt = "black quilted jacket"
+        <p>₹1,899</p>
+        <a href="website.html" class="btn-view">View Options</a>
+      </div>
+
+      <div class="featured-card">
+        <img src="https://rukminim2.flixcart.com/image/1280/1280/xif0q/jacket/q/2/i/xxl-1-no-gaf-jacket14-ayushg-original-imahqgzu3vawdjeb.jpeg?q=90" alt="Cream Fur-Collar Long Parka">
+        <h3>Cream Fur-Collar Parka</h3>
+        <p>₹2,499</p>
+        <a href="website.html" class="btn-view">View Options</a>
+      </div>
+
+    </div>
+  </section>
+
+    <footer style="text-align: center; padding: 24px 20px; margin-top: 40px; background-color: #ffffff; border-top: 1px solid #e0e0e0; color: #555; font-size: 14px;">
+    <p style="margin: 0 0 6px; font-weight: bold; color: #222; font-size: 16px;">fashionstylingwithkeerthi</p>
+    <p style="margin: 0;">&copy; 2026 @fashionstylingwithkeerthi. All rights reserved.</p>
+  </footer>
+
+
+</body>
+</html>

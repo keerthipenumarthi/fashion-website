@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logged Out - Winter Store</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #f4f6f8;
+    }
+
+    .logout-card {
+      background: #ffffff;
+      width: 100%;
+      max-width: 380px;
+      padding: 36px 32px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+
+    .check-icon {
+      width: 56px;
+      height: 56px;
+      margin: 0 auto 16px;
+      background-color: #e6f4ea;
+      color: #1e8e3e;
+      font-size: 28px;
+      font-weight: bold;
+      line-height: 56px;
+      border-radius: 50%;
+    }
+
+    .logout-card h2 {
+      margin: 0 0 10px;
+      color: #222;
+    }
+
+    .logout-card p {
+      margin: 0 0 24px;
+      color: #666;
+      font-size: 15px;
+      line-height: 1.4;
+    }
+
+    .btn-group {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .btn-primary, .btn-secondary {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      font-size: 15px;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+
+    .btn-primary {
+      background-color: #007bff;
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background-color: #0056b3;
+    }
+
+    .btn-secondary {
+      background-color: #f0f0f0;
+      color: #333;
+    }
+
+    .btn-secondary:hover {
+      background-color: #e2e2e2;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="logout-card">
+    <div class="check-icon">✓</div>
+    <h2>You've Been Logged Out</h2>
+    <p>Thank you for visiting our store. You have safely signed out of your account.</p>
+
+    <div class="btn-group">
+      <a href="login.html" class="btn-primary">Log In Again</a>
+      <a href="website.html" class="btn-secondary">Back to Store</a>
+    </div>
+  </div>
+
+</body>
+</html>
+

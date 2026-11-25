@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile - fashionstylingwithkeerthi</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background-color: #f4f6f8;
+      color: #222;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* Top Navigation Bar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 32px;
+      background-color: #ffffff;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      font-size: 20px;
+      font-weight: bold;
+      color: #007bff;
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+      font-size: 15px;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: #007bff;
+    }
+
+    /* Main Profile Container */
+    .profile-wrapper {
+      max-width: 900px;
+      width: 100%;
+      margin: 40px auto;
+      padding: 0 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      flex: 1;
+    }
+
+    /* Profile Header Banner Card */
+    .profile-header-card {
+      background-color: #ffffff;
+      padding: 28px 32px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .user-info {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .avatar {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #007bff, #0056b3);
+      color: white;
+      font-size: 28px;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .user-info h1 {
+      margin: 0 0 4px;
+      font-size: 24px;
+      color: #222;
+    }
+
+    .user-info p {
+      margin: 0;
+      color: #666;
+      font-size: 14px;
+    }
+
+    .badge {
+      display: inline-block;
+      margin-top: 6px;
+      padding: 4px 10px;
+      background-color: #e7f1ff;
+      color: #007bff;
+      font-size: 12px;
+      font-weight: bold;
+      border-radius: 20px;
+    }
+
+    .btn-logout {
+      padding: 10px 20px;
+      background-color: #fee2e2;
+      color: #dc2626;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 14px;
+      border-radius: 6px;
+    }
+
+    .btn-logout:hover {
+      background-color: #fecaca;
+    }
+
+    /* White Card Sections */
+    .card-section {
+      background-color: #ffffff;
+      padding: 28px 32px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    }
+
+    .card-section h2 {
+      margin: 0 0 18px;
+      font-size: 20px;
+      color: #222;
+      border-bottom: 2px solid #f0f0f0;
+      padding-bottom: 10px;
+    }
+
+    /* Form Grid */
+    .form-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .form-group {
+      flex: 1 1 260px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-group.full-width {
+      flex: 1 1 100%;
+    }
+
+    .form-group label {
+      font-size: 14px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    .form-group input,
+    .form-group select {
+      padding: 10px 12px;
+      font-size: 15px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus {
+      outline: none;
+      border-color: #007bff;
+    }
+
+    .btn-save {
+      margin-top: 18px;
+      padding: 12px 24px;
+      background-color: #007bff;
+      color: white;
+      font-size: 15px;
+      font-weight: bold;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .btn-save:hover {
+      background-color: #0056b3;
+    }
+
+    /* Recent Orders List */
+    .order-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 0;
+      border-bottom: 1px solid #eee;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .order-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .order-details h4 {
+      margin: 0 0 4px;
+      font-size: 16px;
+      color: #222;
+    }
+
+    .order-details p {
+      margin: 0;
+      font-size: 13px;
+      color: #666;
+    }
+
+    .order-status {
+      text-align: right;
+    }
+
+    .order-price {
+      display: block;
+      font-weight: bold;
+      font-size: 15px;
+      color: #222;
+      margin-bottom: 4px;
+    }
+
+    .status-pill {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: bold;
+      background-color: #e6f4ea;
+      color: #1e8e3e;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 24px 20px;
+      margin-top: auto;
+      background-color: #ffffff;
+      border-top: 1px solid #e0e0e0;
+      color: #555;
+      font-size: 14px;
+    }
+
+    footer .brand-name {
+      margin: 0 0 6px;
+      font-weight: bold;
+      color: #222;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation Menu -->
+  <nav class="navbar">
+    <a href="home.html" class="logo">fashionstylingwithkeerthi</a>
+    <div class="nav-links">
+      <a href="home.html">Home</a>
+      <a href="website.html">Shop Jackets</a>
+      <a href="about.html">About</a>
+      <a href="profile.html" class="active">Profile</a>
+      <a href="login.html">Login</a>
+      <a href="logout.html">Logout</a>
+    </div>
+  </nav>
+
+  <!-- Main Profile Content -->
+  <main class="profile-wrapper">
+
+    <!-- Top User Header -->
+    <section class="profile-header-card">
+      <div class="user-info">
+        <div class="avatar">K</div>
+        <div>
+          <h1>Keerthi</h1>
+          <p>keerthi@example.com &bull; Member since 2026</p>
+          <span class="badge">Style Club Member</span>
+        </div>
+      </div>
+      <a href="logout.html" class="btn-logout">Sign Out</a>
+    </section>
+
+    <!-- Personal Details & Styling Preferences Form -->
+    <section class="card-section">
+      <h2>Account & Styling Preferences</h2>
+      <form onsubmit="alert('Profile details saved!'); return false;">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="full-name">Full Name</label>
+            <input type="text" id="full-name" value="Keerthi">
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" value="keerthi@example.com">
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="+91 98765 43210">
+          </div>
+
+          <div class="form-group">
+            <label for="preferred-size">Default Jacket Size</label>
+            <select id="preferred-size">
+              <option value="S">Small (S)</option>
+              <option value="M" selected>Medium (M)</option>
+              <option value="L">Large (L)</option>
+              <option value="XL">Extra Large (XL)</option>
+            </select>
+          </div>
+
+          <div class="form-group full-width">
+            <label for="address">Shipping Address</label>
+            <input type="text" id="address" placeholder="Enter your street address, city, and PIN code">
+          </div>
+        </div>
+
+        <button type="submit" class="btn-save">Save Changes</button>
+      </form>
+    </section>
+
+    <!-- Recent Orders History -->
+    <section class="card-section">
+      <h2>Recent Orders</h2>
+      <div class="order-item">
+        <div class="order-details">
+          <h4>Grey Hooded Puffer Jacket (Size: M)</h4>
+          <p>Order #FSK-1042 &bull; Placed on Nov 12, 2026</p>
+        </div>
+        <div class="order-status">
+          <span class="order-price">₹1,499</span>
+          <span class="status-pill">Delivered</span>
+        </div>
+      </div>
+
+      <div class="order-item">
+        <div class="order-details">
+          <h4>Cream Fur-Collar Long Parka (Size: M)</h4>
+          <p>Order #FSK-1038 &bull; Placed on Nov 04, 2026</p>
+        </div>
+        <div class="order-status">
+          <span class="order-price">₹2,499</span>
+          <span class="status-pill">Delivered</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p class="brand-name">fashionstylingwithkeerthi</p>
+    <p style="margin: 0;">&copy; 2026 fashionstylingwithkeerthi. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
